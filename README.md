@@ -17,7 +17,7 @@ Since May 2022 I've been at TTG International, working on network topology plann
 | [orcunenes.com](https://github.com/orcunenes/orcunenes.com) | My portfolio site, in English, Turkish and German | React, Vite, Tailwind CSS |
 | [name-city-game](https://github.com/orcunenes/name-city-game) | Desktop version of the "Name, Place, Animal, Thing" word game | C#, WinForms, SQLite |
 | [TestPedia](https://github.com/orcunenes/TestPedia) | Quiz maker for middle and high schools | C#, WinForms, SQLite |
-| [PC-SUGGESTER](https://github.com/orcunenes/PC-SUGGESTER) | Reads your PC's hardware and compares it with what your apps need | C#, WinForms, SQLite |
+| [PC-SUGGESTER](https://github.com/orcunenes/PC-SUGGESTER) | Reads your PC's GPU, CPU, RAM and storage; hardware suggestions are in progress | C#, WinForms, SQLite |
 
 ### Contact
 
