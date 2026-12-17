@@ -14,10 +14,14 @@ Since May 2022 I've been at TTG International, working on network topology plann
 
 | Project | What it is | Built with |
 |---|---|---|
+| [ravencorestudio-web](https://github.com/orcunenes/ravencorestudio-web) | Website of my indie Android studio, [live here](https://ravencorestudio.com) | React, Vite |
+| [astral-legends](https://github.com/orcunenes/astral-legends) | Fantasy RPG prototype that runs in the browser | React, TypeScript, Three.js, PixiJS |
+| [covenant-bot](https://github.com/orcunenes/covenant-bot) | Turkish Discord bot for moderation, registration and tickets | Node.js, discord.js, SQLite |
+| [maclarcom](https://github.com/orcunenes/maclarcom) | Daily football matches and live scores | JavaScript |
+| [autoclicker](https://github.com/orcunenes/autoclicker) | Desktop autoclicker with image detection and hotkeys | Python, Tkinter |
 | [orcunenes.com](https://github.com/orcunenes/orcunenes.com) | My portfolio site, in English, Turkish and German | React, Vite, Tailwind CSS |
-| [name-city-game](https://github.com/orcunenes/name-city-game) | Desktop version of the "Name, Place, Animal, Thing" word game | C#, WinForms, SQLite |
-| [TestPedia](https://github.com/orcunenes/TestPedia) | Quiz maker for middle and high schools | C#, WinForms, SQLite |
-| [PC-SUGGESTER](https://github.com/orcunenes/PC-SUGGESTER) | Reads your PC's GPU, CPU, RAM and storage; hardware suggestions are in progress | C#, WinForms, SQLite |
+
+In December 2026 I cleaned up this account and moved projects here that had only lived on my own computer, so many of them start with a single commit. My older WinForms apps, like [name-city-game](https://github.com/orcunenes/name-city-game) and [TestPedia](https://github.com/orcunenes/TestPedia), are archived.
 
 ### Contact
 
