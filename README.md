@@ -19,7 +19,7 @@ Since May 2022 I've been at TTG International, working on network topology plann
 | [covenant-bot](https://github.com/orcunenes/covenant-bot) | Turkish Discord bot for moderation, registration and tickets | Node.js, discord.js, SQLite |
 | [maclarcom](https://github.com/orcunenes/maclarcom) | Daily football matches and live scores | JavaScript |
 | [autoclicker](https://github.com/orcunenes/autoclicker) | Desktop autoclicker with image detection and hotkeys | Python, Tkinter |
-| [orcunenes.com](https://github.com/orcunenes/orcunenes.com) | My portfolio site, in English, Turkish and German | React, Vite, Tailwind CSS |
+| [orcunenes.com](https://orcunenes.com) | My personal site, in English and Turkish | Astro, TypeScript |
 
 In December 2026 I cleaned up this account and moved projects here that had only lived on my own computer, so many of them start with a single commit. My older WinForms apps, like [name-city-game](https://github.com/orcunenes/name-city-game) and [TestPedia](https://github.com/orcunenes/TestPedia), are archived.
 
