@@ -2,7 +2,7 @@
 
 Full-stack developer working mostly with **.NET** and **React**.
 
-Since May 2022 I've been at TTG International, working on network topology planning software for telecom companies and on dashboards that make complex network data readable. I've also been freelancing since 2018.
+Since May 2022 I've been at TTG International, working on network topology planning software for telecom companies and on dashboards that make complex network data readable.
 
 ### Tech I work with
 
