@@ -10,6 +10,16 @@ Since May 2022 I've been at TTG International, working on network topology plann
 **Frontend:** JavaScript, TypeScript, React, Tailwind CSS  
 **Also:** Python, Docker, Git
 
+### Games
+
+I make games as [RavenCore Studio](https://ravencorestudio.com).
+
+| Game | What it is | Platform |
+|---|---|---|
+| [Tidy Everything Together: The Mall](https://ravencorestudio.itch.io/tidy-everything-together-the-mall) | A tidying game for up to four players, with 10,384 products to put back on their shelves | Windows, out now |
+| [WordQuiz](https://play.google.com/store/apps/details?id=com.ravencore.mobile_english) | Short English and Turkish vocabulary quizzes that work offline | Android, out now |
+| [Card Shop Sim](https://orcunenes.com/card-shop-sim/) | A game about running a trading card shop, with a card game you can play inside it | PC, in development |
+
 ### Projects
 
 | Project | What it is | Built with |
