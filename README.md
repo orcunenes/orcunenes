@@ -24,7 +24,7 @@ I make games as [RavenCore Studio](https://ravencorestudio.com).
 
 | Project | What it is | Built with |
 |---|---|---|
-| [ravencorestudio-web](https://github.com/orcunenes/ravencorestudio-web) | Website of my indie Android studio, [live here](https://ravencorestudio.com) | React, Vite |
+| [ravencorestudio.com](https://ravencorestudio.com) | Website of my game studio, in English and Turkish | Astro, TypeScript |
 | [astral-legends](https://github.com/orcunenes/astral-legends) | Fantasy RPG prototype that runs in the browser | React, TypeScript, Three.js, PixiJS |
 | [covenant-bot](https://github.com/orcunenes/covenant-bot) | Turkish Discord bot for moderation, registration and tickets | Node.js, discord.js, SQLite |
 | [maclarcom](https://github.com/orcunenes/maclarcom) | Daily football matches and live scores | JavaScript |
